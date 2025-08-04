@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept_intro">
+  <title>Getting Started with DITA</title>
+  <shortdesc>This concept explains what DITA is and why it's useful.</shortdesc>
+  <conbody>
+    <p>DITA (Darwin Information Typing Architecture) is an XML-based standard for structured authoring.</p>
+  </conbody>
+</concept>

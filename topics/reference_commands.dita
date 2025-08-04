@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref_commands">
+  <title>DITA Commands</title>
+  <refbody>
+    <section>
+      <title>Basic Commands</title>
+      <p>DITA-OT provides commands like <codeph>dita</codeph> for builds.</p>
+    </section>
+  </refbody>
+</reference>
