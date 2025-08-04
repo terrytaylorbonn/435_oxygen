@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
-<map title="FrameMaker-Compatible DITA Project">
+<map title="FrameMaker2-Compatible DITA Project">
   <topicref href="topics/concept_intro.dita" navtitle="Introduction"/>
   <topicref href="topics/task_install.dita" navtitle="Installation Task"/>
   <topicref href="topics/reference_commands.dita" navtitle="Commands Reference"/>
