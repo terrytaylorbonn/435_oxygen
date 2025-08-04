@@ -4,4 +4,6 @@
   <topicref href="topics/concept_intro.dita" navtitle="Introduction"/>
   <topicref href="topics/task_install.dita" navtitle="Installation Task"/>
   <topicref href="topics/reference_commands.dita" navtitle="Commands Reference"/>
+  <topicref href="topics/troubleshooting_network.dita" navtitle="Troubleshooting: Network Issues"/>
+  <glossref href="topics/glossentry_topic.dita" keys="dita-ot" navtitle="Glossary: DITA-OT"/>
 </map>

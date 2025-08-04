@@ -1,0 +1,34 @@
+/* Custom PDF Styling */
+*[class~="topic/title"] {
+  color: #003366;
+  font-family: Arial, sans-serif;
+  font-size: 20pt;
+  font-weight: bold;
+  margin-top: 12pt;
+  margin-bottom: 12pt;
+}
+
+/* Custom page body text */
+*[class~="topic/p"] {
+  font-family: Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #222;
+}
+
+/* Header */
+@page {
+  @top-center {
+    content: "FrameMaker-Compatible DITA Guide";
+    font-family: Arial;
+    font-size: 10pt;
+    color: red;
+  }
+
+  @bottom-center {
+    content: "Page " counter(page);
+    font-family: Arial;
+    font-size: 10pt;
+    color: red;
+  }
+}
