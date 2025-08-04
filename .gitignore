@@ -1,0 +1,11 @@
+# Ignore Oxygen-generated output and temp folders
+/out/
+/temp/
+/*.bak
+*.log
+*.lock
+*.class
+*.DS_Store
+*.iml
+*.ipr
+*.iws
